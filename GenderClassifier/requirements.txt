@@ -1,0 +1,14 @@
+
+librosa
+numpy
+tensorflow
+Flask
+keras
+openai-whisper
+edge_tts
+pandas
+ffmpeg
+pydub
+shutil
+tkinter
+
