@@ -54,7 +54,7 @@ def analyze():
     try:
         # 1. Detectar género
         gender = predict_gender(AUDIO_INPUT_PATH)
-        print("🎯Género detectado:", gender)
+        print("Género detectado:", gender)
         
 
         # 2. Transcribir texto

@@ -3,7 +3,7 @@ import os
 import shutil
 
 # Ruta base del dataset
-base_dir = r"C:\Users\astt2\Desktop\UTP\ciclo 9\JuegosInteractivos2\16\PryReconcVoz\DatasetVoices\cv-corpus-21.0-delta-2025-03-14-es\cv-corpus-21.0-delta-2025-03-14\es"
+base_dir = r"C:\Users\..\DatasetVoices\cv-corpus-21.0-delta-2025-03-14-es\cv-corpus-21.0-delta-2025-03-14\es"
 clips_dir = os.path.join(base_dir, "clips")
 tsv_path = os.path.join(base_dir, "validated.tsv")
 

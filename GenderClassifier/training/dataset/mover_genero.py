@@ -4,7 +4,7 @@ import os
 from tqdm import tqdm
 
 # Rutas
-ruta_base = r'C:\Users\astt2\Desktop\UTP\ciclo 9\JuegosInteractivos2\16\PryReconcVoz\DatasetVoices\cv-corpus-19.0-delta-2024-09-13\es'
+ruta_base = r'C:\Users\..\DatasetVoices\cv-corpus-19.0-delta-2024-09-13\es'
 ruta_tsv = os.path.join(ruta_base, 'other.tsv')
 ruta_clips = os.path.join(ruta_base, 'clips')
 ruta_destino_male = os.path.join(ruta_base, 'audio_male')

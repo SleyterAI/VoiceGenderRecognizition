@@ -2,12 +2,12 @@ from pydub import AudioSegment
 import os
 
 # Rutas de entrada
-ruta_male_mp3 = r'C:\Users\astt2\Desktop\UTP\ciclo 9\JuegosInteractivos2\16\PryReconcVoz\GenderClassifier\training\dataset\male'
-ruta_female_mp3 = r'C:\Users\astt2\Desktop\UTP\ciclo 9\JuegosInteractivos2\16\PryReconcVoz\GenderClassifier\training\dataset\female'
+ruta_male_mp3 = r'C:\Users\..\GenderClassifier\training\dataset\male'
+ruta_female_mp3 = r'C:\Users\..\GenderClassifier\training\dataset\female'
 
 # Rutas de salida
-ruta_male_wav = r'C:\Users\astt2\Desktop\UTP\ciclo 9\JuegosInteractivos2\16\PryReconcVoz\GenderClassifier\training\dataset\male_wav'
-ruta_female_wav = r'C:\Users\astt2\Desktop\UTP\ciclo 9\JuegosInteractivos2\16\PryReconcVoz\GenderClassifier\training\dataset\female_wav'
+ruta_male_wav = r'C:\Users\..\GenderClassifier\training\dataset\male_wav'
+ruta_female_wav = r'C:\Users\..\GenderClassifier\training\dataset\female_wav'
 
 # Asegúrate de que las carpetas de salida existan
 os.makedirs(ruta_male_wav, exist_ok=True)
@@ -31,5 +31,5 @@ convertir_mp3_a_wav(ruta_male_mp3, ruta_male_wav)
 print("\nConvirtiendo archivos de voz femenina...")
 convertir_mp3_a_wav(ruta_female_mp3, ruta_female_wav)
 
-print("\n✅ Conversión completa.")
+print("\n Conversión completa.")
 

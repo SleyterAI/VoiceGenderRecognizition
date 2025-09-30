@@ -22,6 +22,6 @@ def predict_gender(audio_path):
     return "male" if label == 0 else "female"
 
 # Ejemplo de uso
-#audio_path = r"C:\Users\Desktop\PryReconcVoz\GenderClassifier\training\dataset\male_wav\common_voice_es_42672182.wav"
-#audio_path = r"C:\Users\Desktop\\audioPruebaWav.wav"
+#audio_path = r"C:\Users\..\GenderClassifier\training\dataset\male_wav\common_voice_es_42672182.wav"
+#audio_path = r"C:\Users\..\\audioPruebaWav.wav"
 #print("Predicción obtenida...........:", predict_gender(audio_path))

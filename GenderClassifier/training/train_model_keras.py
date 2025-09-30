@@ -10,7 +10,7 @@ from tensorflow.keras.optimizers import Adam
 from tensorflow.keras.callbacks import EarlyStopping
 
 #Configuración
-DATASET_PATH = r"C:\Users\astt2\Desktop\UTP\ciclo 9\JuegosInteractivos2\16\PryReconcVoz\GenderClassifier\training\dataset"
+DATASET_PATH = r"C:\Users\..\GenderClassifier\training\dataset"
 GENDER_LABELS = {'male_wav': 0, 'female_wav': 1}
 
 #Función para extraer características
@@ -71,7 +71,7 @@ model.fit(
 )
 
 #Guardar modelo keras
-output_path = r"C:\Users\astt2\Desktop\UTP\ciclo 9\JuegosInteractivos2\16\PryReconcVoz\GenderClassifier\model\gender_model.keras"
+output_path = r"C:\Users\..\GenderClassifier\model\gender_model.keras"
 os.makedirs(os.path.dirname(output_path), exist_ok=True)
 model.save(output_path)
 
